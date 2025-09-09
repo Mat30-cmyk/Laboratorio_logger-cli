@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "nombre": "Ana",
+    "contrasena": "1234",
+    "rol": "admin",
+    "estado": "activo"
+  },
+  {
+    "id": 2,
+    "nombre": "Luis",
+    "contrasena": "qwerty",
+    "rol": "editor",
+    "estado": "activo"
+  },
+  {
+    "id": 3,
+    "nombre": "Pedro",
+    "contrasena": "pedro123",
+    "rol": "lector",
+    "estado": "inactivo"
+  },
+  {
+    "id": 4,
+    "nombre": "Sofia",
+    "contrasena": "sofia567",
+    "rol": "admin",
+    "estado": "activo"
+  },
+  {
+    "id": 5,
+    "nombre": "Javier",
+    "contrasena": "javier00",
+    "rol": "editor",
+    "estado": "activo"
+  },
+  {
+    "id": 6,
+    "nombre": "Maria",
+    "contrasena": "maria89",
+    "rol": "lector",
+    "estado": "activo"
+  },
+  {
+    "id": 7,
+    "nombre": "Mateo",
+    "contrasena": "qwerty",
+    "rol": "user",
+    "estado": "activo"
+  },
+  {
+    "id": 8,
+    "nombre": "Samuel",
+    "contrasena": "samu0987",
+    "rol": "admin",
+    "estado": "activo"
+  }
+]
